@@ -1,0 +1,942 @@
+{
+  "name": "Australia",
+  "slug": "australia",
+  "iso2": "AU",
+  "accent": "#00008B",
+  "capital": "Canberra",
+  "officialName": "Commonwealth of Australia",
+  "tagline": "Canberra desks of the second Albanese ministry: Medicare, myGov, the ATO, and the NDIS",
+  "population": "~27 million (2025 estimate)",
+  "departmentsOnline": 15,
+  "languages": [
+    "English"
+  ],
+  "heroVariant": "classic",
+  "valueProps": [
+    "Medicare, the PBS, and the NDIS are named under Butler's health and ageing portfolio",
+    "The ATO, myGov, and Centrelink are tied to the ministers who actually hold them",
+    "States and territories are the map, not a generic coastal province"
+  ],
+  "priorityServices": [
+    "department-of-health-and-aged-care",
+    "department-of-education",
+    "department-of-the-treasury",
+    "department-of-finance",
+    "department-of-social-services",
+    "department-of-home-affairs"
+  ],
+  "nationalFocus": "Second Albanese ministry: Medicare, the NDIS, the ATO, myGov, and Centrelink, with state and territory routing.",
+  "geo": {
+    "levels": [
+      "State or territory",
+      "Local government area",
+      "Suburb"
+    ],
+    "regions": [
+      {
+        "name": "New South Wales",
+        "districts": [
+          {
+            "name": "City of Sydney",
+            "areas": [
+              "City of Sydney",
+              "Newcastle"
+            ]
+          },
+          {
+            "name": "Newcastle",
+            "areas": [
+              "Newcastle",
+              "City of Sydney"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Victoria",
+        "districts": [
+          {
+            "name": "City of Melbourne",
+            "areas": [
+              "City of Melbourne",
+              "Greater Geelong"
+            ]
+          },
+          {
+            "name": "Greater Geelong",
+            "areas": [
+              "Greater Geelong",
+              "City of Melbourne"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Queensland",
+        "districts": [
+          {
+            "name": "Brisbane",
+            "areas": [
+              "Brisbane",
+              "Cairns"
+            ]
+          },
+          {
+            "name": "Cairns",
+            "areas": [
+              "Cairns",
+              "Brisbane"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Western Australia",
+        "districts": [
+          {
+            "name": "City of Perth",
+            "areas": [
+              "City of Perth",
+              "Kalgoorlie-Boulder"
+            ]
+          },
+          {
+            "name": "Kalgoorlie-Boulder",
+            "areas": [
+              "Kalgoorlie-Boulder",
+              "City of Perth"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "South Australia",
+        "districts": [
+          {
+            "name": "City of Adelaide",
+            "areas": [
+              "City of Adelaide",
+              "Mount Gambier"
+            ]
+          },
+          {
+            "name": "Mount Gambier",
+            "areas": [
+              "Mount Gambier",
+              "City of Adelaide"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Tasmania",
+        "districts": [
+          {
+            "name": "City of Hobart",
+            "areas": [
+              "City of Hobart",
+              "Launceston"
+            ]
+          },
+          {
+            "name": "Launceston",
+            "areas": [
+              "Launceston",
+              "City of Hobart"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Australian Capital Territory",
+        "districts": [
+          {
+            "name": "Canberra Central",
+            "areas": [
+              "Canberra Central",
+              "Belconnen"
+            ]
+          },
+          {
+            "name": "Belconnen",
+            "areas": [
+              "Belconnen",
+              "Canberra Central"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Northern Territory",
+        "districts": [
+          {
+            "name": "Darwin",
+            "areas": [
+              "Darwin",
+              "Alice Springs"
+            ]
+          },
+          {
+            "name": "Alice Springs",
+            "areas": [
+              "Alice Springs",
+              "Darwin"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "quality": {
+    "unique": true,
+    "featuresComplete": true,
+    "readmeContact": true,
+    "version": 2
+  },
+  "governmentForm": "Federal parliamentary monarchy and Commonwealth realm. The King is head of state, represented by a governor-general, and the prime minister leads the cabinet in the House of Representatives.",
+  "executive": "Verified 2 December 2026: King Charles III, Governor-General Sam Mostyn, Prime Minister Anthony Albanese. The second Albanese ministry was sworn in on 13 May 2025. Mark Butler is Minister for Health and Ageing and for the NDIS. Jim Chalmers is Treasurer. Penny Wong is Minister for Foreign Affairs. Tony Burke holds Home Affairs, immigration, cyber security, and the arts.",
+  "repoDescription": "Australia portal for Anthony Albanese's second ministry: Medicare, the NDIS, the ATO, and myGov, routed by state and territory. By Imran Ahmed.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Second_Albanese_ministry",
+    "https://www.pm.gov.au/media/ministerial-arrangements-12may25"
+  ],
+  "ministries": [
+    {
+      "slug": "department-of-health-and-aged-care",
+      "name": "Department of Health and Aged Care",
+      "description": "Mark Butler is Minister for Health and Ageing and the cabinet minister for the National Disability Insurance Scheme. Medicare and the Pharmaceutical Benefits Scheme are the cards residents carry.",
+      "icon": "HeartPulse",
+      "accent": "#0F766E",
+      "services": [
+        {
+          "name": "Medicare enrolment",
+          "description": "Medicare enrolment is filed with Department of Health and Aged Care. Mark Butler is Minister for Health and Ageing and the cabinet minister for the National Disability Insurance Scheme. Medicare and the Pharmaceutical Benefits Scheme are the cards residents carry."
+        },
+        {
+          "name": "Pharmaceutical Benefits Scheme prescription",
+          "description": "Pharmaceutical Benefits Scheme prescription is filed with Department of Health and Aged Care. Mark Butler is Minister for Health and Ageing and the cabinet minister for the National Disability Insurance Scheme. Medicare and the Pharmaceutical Benefits Scheme are the cards residents carry."
+        },
+        {
+          "name": "NDIS access request",
+          "description": "NDIS access request is filed with Department of Health and Aged Care. Mark Butler is Minister for Health and Ageing and the cabinet minister for the National Disability Insurance Scheme. Medicare and the Pharmaceutical Benefits Scheme are the cards residents carry."
+        }
+      ],
+      "commonIssues": [
+        "The Medicare card spelling does not match the Medicare enrolment file, so Department of Health and Aged Care sends the applicant back.",
+        "Pharmaceutical Benefits Scheme prescription slots in Canberra fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for NDIS access request was issued without the stamp Department of Health and Aged Care requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original Medicare card. Department of Health and Aged Care will not open a Medicare enrolment file from a phone photo alone.",
+        "Keep the stamped receipt for Pharmaceutical Benefits Scheme prescription with the Medicare card until Department of Health and Aged Care marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Medicare enrolment",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Medicare enrolment",
+              "body": "Mark Butler is Minister for Health and Ageing and the cabinet minister for the National Disability Insurance Scheme. Medicare and the Pharmaceutical Benefits Scheme are the cards residents carry. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the Medicare card to the form",
+              "body": "The name and number on the Medicare card must match the Medicare enrolment form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Medicare enrolment receipt before you leave Canberra. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ],
+      "role": "health"
+    },
+    {
+      "slug": "department-of-education",
+      "name": "Department of Education",
+      "description": "Jason Clare's education department handles Commonwealth school funding agreements and international education, while state departments still run the schools.",
+      "icon": "GraduationCap",
+      "accent": "#1D4ED8",
+      "services": [
+        {
+          "name": "Unique Student Identifier",
+          "description": "Unique Student Identifier is filed with Department of Education. Jason Clare's education department handles Commonwealth school funding agreements and international education, while state departments still run the schools."
+        },
+        {
+          "name": "Commonwealth school funding query",
+          "description": "Commonwealth school funding query is filed with Department of Education. Jason Clare's education department handles Commonwealth school funding agreements and international education, while state departments still run the schools."
+        },
+        {
+          "name": "International education registration",
+          "description": "International education registration is filed with Department of Education. Jason Clare's education department handles Commonwealth school funding agreements and international education, while state departments still run the schools."
+        }
+      ],
+      "commonIssues": [
+        "The Medicare card spelling does not match the Unique Student Identifier file, so Department of Education sends the applicant back.",
+        "Commonwealth school funding query slots in Canberra fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for International education registration was issued without the stamp Department of Education requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original Medicare card. Department of Education will not open a Unique Student Identifier file from a phone photo alone.",
+        "Keep the stamped receipt for Commonwealth school funding query with the Medicare card until Department of Education marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Unique Student Identifier",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Unique Student Identifier",
+              "body": "Jason Clare's education department handles Commonwealth school funding agreements and international education, while state departments still run the schools. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the Medicare card to the form",
+              "body": "The name and number on the Medicare card must match the Unique Student Identifier form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Unique Student Identifier receipt before you leave Canberra. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ],
+      "role": "education"
+    },
+    {
+      "slug": "department-of-the-treasury",
+      "name": "Department of the Treasury",
+      "description": "Treasurer Jim Chalmers leads Treasury. The Australian Taxation Office assesses income tax and the tax file number.",
+      "icon": "Banknote",
+      "accent": "#B45309",
+      "services": [
+        {
+          "name": "Tax file number",
+          "description": "Tax file number is filed with Department of the Treasury. Treasurer Jim Chalmers leads Treasury. The Australian Taxation Office assesses income tax and the tax file number."
+        },
+        {
+          "name": "Income tax assessment",
+          "description": "Income tax assessment is filed with Department of the Treasury. Treasurer Jim Chalmers leads Treasury. The Australian Taxation Office assesses income tax and the tax file number."
+        },
+        {
+          "name": "Business activity statement",
+          "description": "Business activity statement is filed with Department of the Treasury. Treasurer Jim Chalmers leads Treasury. The Australian Taxation Office assesses income tax and the tax file number."
+        }
+      ],
+      "commonIssues": [
+        "The Medicare card spelling does not match the Tax file number file, so Department of the Treasury sends the applicant back.",
+        "Income tax assessment slots in Canberra fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Business activity statement was issued without the stamp Department of the Treasury requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original Medicare card. Department of the Treasury will not open a Tax file number file from a phone photo alone.",
+        "Keep the stamped receipt for Income tax assessment with the Medicare card until Department of the Treasury marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Tax file number",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Tax file number",
+              "body": "Treasurer Jim Chalmers leads Treasury. The Australian Taxation Office assesses income tax and the tax file number. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the Medicare card to the form",
+              "body": "The name and number on the Medicare card must match the Tax file number form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Tax file number receipt before you leave Canberra. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "department-of-finance",
+      "name": "Department of Finance",
+      "description": "Katy Gallagher is Minister for Finance, the Public Service, Women, and Government Services. myGov and Services Australia sit with those responsibilities.",
+      "icon": "Receipt",
+      "accent": "#1E3A8A",
+      "services": [
+        {
+          "name": "myGov account link",
+          "description": "myGov account link is filed with Department of Finance. Katy Gallagher is Minister for Finance, the Public Service, Women, and Government Services. myGov and Services Australia sit with those responsibilities."
+        },
+        {
+          "name": "Services Australia payment query",
+          "description": "Services Australia payment query is filed with Department of Finance. Katy Gallagher is Minister for Finance, the Public Service, Women, and Government Services. myGov and Services Australia sit with those responsibilities."
+        },
+        {
+          "name": "Government services complaint",
+          "description": "Government services complaint is filed with Department of Finance. Katy Gallagher is Minister for Finance, the Public Service, Women, and Government Services. myGov and Services Australia sit with those responsibilities."
+        }
+      ],
+      "commonIssues": [
+        "The Medicare card spelling does not match the myGov account link file, so Department of Finance sends the applicant back.",
+        "Services Australia payment query slots in Canberra fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Government services complaint was issued without the stamp Department of Finance requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original Medicare card. Department of Finance will not open a myGov account link file from a phone photo alone.",
+        "Keep the stamped receipt for Services Australia payment query with the Medicare card until Department of Finance marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File myGov account link",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for myGov account link",
+              "body": "Katy Gallagher is Minister for Finance, the Public Service, Women, and Government Services. myGov and Services Australia sit with those responsibilities. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the Medicare card to the form",
+              "body": "The name and number on the Medicare card must match the myGov account link form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the myGov account link receipt before you leave Canberra. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "department-of-social-services",
+      "name": "Department of Social Services",
+      "description": "Tanya Plibersek is Minister for Social Services. Centrelink payments that are not the NDIS are opened on this side of Services Australia.",
+      "icon": "HandHeart",
+      "accent": "#9D174D",
+      "services": [
+        {
+          "name": "Centrelink claim",
+          "description": "Centrelink claim is filed with Department of Social Services. Tanya Plibersek is Minister for Social Services. Centrelink payments that are not the NDIS are opened on this side of Services Australia."
+        },
+        {
+          "name": "Concession card",
+          "description": "Concession card is filed with Department of Social Services. Tanya Plibersek is Minister for Social Services. Centrelink payments that are not the NDIS are opened on this side of Services Australia."
+        },
+        {
+          "name": "Crisis payment",
+          "description": "Crisis payment is filed with Department of Social Services. Tanya Plibersek is Minister for Social Services. Centrelink payments that are not the NDIS are opened on this side of Services Australia."
+        }
+      ],
+      "commonIssues": [
+        "The Medicare card spelling does not match the Centrelink claim file, so Department of Social Services sends the applicant back.",
+        "Concession card slots in Canberra fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Crisis payment was issued without the stamp Department of Social Services requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original Medicare card. Department of Social Services will not open a Centrelink claim file from a phone photo alone.",
+        "Keep the stamped receipt for Concession card with the Medicare card until Department of Social Services marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Centrelink claim",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Centrelink claim",
+              "body": "Tanya Plibersek is Minister for Social Services. Centrelink payments that are not the NDIS are opened on this side of Services Australia. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the Medicare card to the form",
+              "body": "The name and number on the Medicare card must match the Centrelink claim form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Centrelink claim receipt before you leave Canberra. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "department-of-home-affairs",
+      "name": "Department of Home Affairs",
+      "description": "Tony Burke holds Home Affairs, immigration and citizenship, cyber security, and the arts. Visas and citizenship ceremonies are this portfolio.",
+      "icon": "Shield",
+      "accent": "#7F1D1D",
+      "services": [
+        {
+          "name": "Visa application",
+          "description": "Visa application is filed with Department of Home Affairs. Tony Burke holds Home Affairs, immigration and citizenship, cyber security, and the arts. Visas and citizenship ceremonies are this portfolio."
+        },
+        {
+          "name": "Citizenship application",
+          "description": "Citizenship application is filed with Department of Home Affairs. Tony Burke holds Home Affairs, immigration and citizenship, cyber security, and the arts. Visas and citizenship ceremonies are this portfolio."
+        },
+        {
+          "name": "Cyber incident report",
+          "description": "Cyber incident report is filed with Department of Home Affairs. Tony Burke holds Home Affairs, immigration and citizenship, cyber security, and the arts. Visas and citizenship ceremonies are this portfolio."
+        }
+      ],
+      "commonIssues": [
+        "The Medicare card spelling does not match the Visa application file, so Department of Home Affairs sends the applicant back.",
+        "Citizenship application slots in Canberra fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Cyber incident report was issued without the stamp Department of Home Affairs requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original Medicare card. Department of Home Affairs will not open a Visa application file from a phone photo alone.",
+        "Keep the stamped receipt for Citizenship application with the Medicare card until Department of Home Affairs marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Visa application",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Visa application",
+              "body": "Tony Burke holds Home Affairs, immigration and citizenship, cyber security, and the arts. Visas and citizenship ceremonies are this portfolio. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the Medicare card to the form",
+              "body": "The name and number on the Medicare card must match the Visa application form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Visa application receipt before you leave Canberra. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "department-of-foreign-affairs-and-trade",
+      "name": "Department of Foreign Affairs and Trade",
+      "description": "Penny Wong is Minister for Foreign Affairs. Passports are issued by the Australian Passport Office in this portfolio. Don Farrell holds trade and tourism.",
+      "icon": "Globe",
+      "accent": "#1D4ED8",
+      "services": [
+        {
+          "name": "Australian passport",
+          "description": "Australian passport is filed with Department of Foreign Affairs and Trade. Penny Wong is Minister for Foreign Affairs. Passports are issued by the Australian Passport Office in this portfolio. Don Farrell holds trade and tourism."
+        },
+        {
+          "name": "Consular registration",
+          "description": "Consular registration is filed with Department of Foreign Affairs and Trade. Penny Wong is Minister for Foreign Affairs. Passports are issued by the Australian Passport Office in this portfolio. Don Farrell holds trade and tourism."
+        },
+        {
+          "name": "Smartraveller enquiry",
+          "description": "Smartraveller enquiry is filed with Department of Foreign Affairs and Trade. Penny Wong is Minister for Foreign Affairs. Passports are issued by the Australian Passport Office in this portfolio. Don Farrell holds trade and tourism."
+        }
+      ],
+      "commonIssues": [
+        "The Medicare card spelling does not match the Australian passport file, so Department of Foreign Affairs and Trade sends the applicant back.",
+        "Consular registration slots in Canberra fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Smartraveller enquiry was issued without the stamp Department of Foreign Affairs and Trade requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original Medicare card. Department of Foreign Affairs and Trade will not open a Australian passport file from a phone photo alone.",
+        "Keep the stamped receipt for Consular registration with the Medicare card until Department of Foreign Affairs and Trade marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Australian passport",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Australian passport",
+              "body": "Penny Wong is Minister for Foreign Affairs. Passports are issued by the Australian Passport Office in this portfolio. Don Farrell holds trade and tourism. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the Medicare card to the form",
+              "body": "The name and number on the Medicare card must match the Australian passport form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Australian passport receipt before you leave Canberra. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "department-of-employment-and-workplace-relations",
+      "name": "Department of Employment and Workplace Relations",
+      "description": "Amanda Rishworth is Minister for Employment and Workplace Relations. Job programmes and the Fair Work side of a workplace complaint start here.",
+      "icon": "Briefcase",
+      "accent": "#9A3412",
+      "services": [
+        {
+          "name": "Workforce Australia enrolment",
+          "description": "Workforce Australia enrolment is filed with Department of Employment and Workplace Relations. Amanda Rishworth is Minister for Employment and Workplace Relations. Job programmes and the Fair Work side of a workplace complaint start here."
+        },
+        {
+          "name": "Fair Work complaint referral",
+          "description": "Fair Work complaint referral is filed with Department of Employment and Workplace Relations. Amanda Rishworth is Minister for Employment and Workplace Relations. Job programmes and the Fair Work side of a workplace complaint start here."
+        },
+        {
+          "name": "Apprenticeship incentive",
+          "description": "Apprenticeship incentive is filed with Department of Employment and Workplace Relations. Amanda Rishworth is Minister for Employment and Workplace Relations. Job programmes and the Fair Work side of a workplace complaint start here."
+        }
+      ],
+      "commonIssues": [
+        "The Medicare card spelling does not match the Workforce Australia enrolment file, so Department of Employment and Workplace Relations sends the applicant back.",
+        "Fair Work complaint referral slots in Canberra fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Apprenticeship incentive was issued without the stamp Department of Employment and Workplace Relations requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original Medicare card. Department of Employment and Workplace Relations will not open a Workforce Australia enrolment file from a phone photo alone.",
+        "Keep the stamped receipt for Fair Work complaint referral with the Medicare card until Department of Employment and Workplace Relations marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Workforce Australia enrolment",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Workforce Australia enrolment",
+              "body": "Amanda Rishworth is Minister for Employment and Workplace Relations. Job programmes and the Fair Work side of a workplace complaint start here. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the Medicare card to the form",
+              "body": "The name and number on the Medicare card must match the Workforce Australia enrolment form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Workforce Australia enrolment receipt before you leave Canberra. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "department-of-agriculture-fisheries-and-forestry",
+      "name": "Department of Agriculture, Fisheries and Forestry",
+      "description": "Julie Collins holds agriculture, fisheries, and forestry. Biosecurity and export certificates for food are this department.",
+      "icon": "Wheat",
+      "accent": "#3F6212",
+      "services": [
+        {
+          "name": "Biosecurity import permit",
+          "description": "Biosecurity import permit is filed with Department of Agriculture, Fisheries and Forestry. Julie Collins holds agriculture, fisheries, and forestry. Biosecurity and export certificates for food are this department."
+        },
+        {
+          "name": "Export certificate",
+          "description": "Export certificate is filed with Department of Agriculture, Fisheries and Forestry. Julie Collins holds agriculture, fisheries, and forestry. Biosecurity and export certificates for food are this department."
+        },
+        {
+          "name": "Drought-support query",
+          "description": "Drought-support query is filed with Department of Agriculture, Fisheries and Forestry. Julie Collins holds agriculture, fisheries, and forestry. Biosecurity and export certificates for food are this department."
+        }
+      ],
+      "commonIssues": [
+        "The Medicare card spelling does not match the Biosecurity import permit file, so Department of Agriculture, Fisheries and Forestry sends the applicant back.",
+        "Export certificate slots in Canberra fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Drought-support query was issued without the stamp Department of Agriculture, Fisheries and Forestry requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original Medicare card. Department of Agriculture, Fisheries and Forestry will not open a Biosecurity import permit file from a phone photo alone.",
+        "Keep the stamped receipt for Export certificate with the Medicare card until Department of Agriculture, Fisheries and Forestry marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Biosecurity import permit",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Biosecurity import permit",
+              "body": "Julie Collins holds agriculture, fisheries, and forestry. Biosecurity and export certificates for food are this department. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the Medicare card to the form",
+              "body": "The name and number on the Medicare card must match the Biosecurity import permit form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Biosecurity import permit receipt before you leave Canberra. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "department-of-climate-change-energy-the-environment-and-water",
+      "name": "Department of Climate Change, Energy, the Environment and Water",
+      "description": "Chris Bowen is Minister for Climate Change and Energy. Murray Watt holds environment and water. The department is the one Commonwealth climate and environment desk.",
+      "icon": "Zap",
+      "accent": "#166534",
+      "services": [
+        {
+          "name": "Energy bill relief query",
+          "description": "Energy bill relief query is filed with Department of Climate Change, Energy, the Environment and Water. Chris Bowen is Minister for Climate Change and Energy. Murray Watt holds environment and water. The department is the one Commonwealth climate and environment desk."
+        },
+        {
+          "name": "Environmental approval",
+          "description": "Environmental approval is filed with Department of Climate Change, Energy, the Environment and Water. Chris Bowen is Minister for Climate Change and Energy. Murray Watt holds environment and water. The department is the one Commonwealth climate and environment desk."
+        },
+        {
+          "name": "Water licence query",
+          "description": "Water licence query is filed with Department of Climate Change, Energy, the Environment and Water. Chris Bowen is Minister for Climate Change and Energy. Murray Watt holds environment and water. The department is the one Commonwealth climate and environment desk."
+        }
+      ],
+      "commonIssues": [
+        "The Medicare card spelling does not match the Energy bill relief query file, so Department of Climate Change, Energy, the Environment and Water sends the applicant back.",
+        "Environmental approval slots in Canberra fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Water licence query was issued without the stamp Department of Climate Change, Energy, the Environment and Water requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original Medicare card. Department of Climate Change, Energy, the Environment and Water will not open a Energy bill relief query file from a phone photo alone.",
+        "Keep the stamped receipt for Environmental approval with the Medicare card until Department of Climate Change, Energy, the Environment and Water marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Energy bill relief query",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Energy bill relief query",
+              "body": "Chris Bowen is Minister for Climate Change and Energy. Murray Watt holds environment and water. The department is the one Commonwealth climate and environment desk. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the Medicare card to the form",
+              "body": "The name and number on the Medicare card must match the Energy bill relief query form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Energy bill relief query receipt before you leave Canberra. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "department-of-infrastructure-transport-regional-development-and-local-government",
+      "name": "Department of Infrastructure, Transport, Regional Development and Local Government",
+      "description": "Catherine King's title covers infrastructure, transport, regional development, and local government. It is the Commonwealth roads, rail, and local-government desk.",
+      "icon": "Bus",
+      "accent": "#92400E",
+      "services": [
+        {
+          "name": "Infrastructure project query",
+          "description": "Infrastructure project query is filed with Department of Infrastructure, Transport, Regional Development and Local Government. Catherine King's title covers infrastructure, transport, regional development, and local government. It is the Commonwealth roads, rail, and local-government desk."
+        },
+        {
+          "name": "Local government grant",
+          "description": "Local government grant is filed with Department of Infrastructure, Transport, Regional Development and Local Government. Catherine King's title covers infrastructure, transport, regional development, and local government. It is the Commonwealth roads, rail, and local-government desk."
+        },
+        {
+          "name": "Vehicle import approval",
+          "description": "Vehicle import approval is filed with Department of Infrastructure, Transport, Regional Development and Local Government. Catherine King's title covers infrastructure, transport, regional development, and local government. It is the Commonwealth roads, rail, and local-government desk."
+        }
+      ],
+      "commonIssues": [
+        "The Medicare card spelling does not match the Infrastructure project query file, so Department of Infrastructure, Transport, Regional Development and Local Government sends the applicant back.",
+        "Local government grant slots in Canberra fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Vehicle import approval was issued without the stamp Department of Infrastructure, Transport, Regional Development and Local Government requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original Medicare card. Department of Infrastructure, Transport, Regional Development and Local Government will not open a Infrastructure project query file from a phone photo alone.",
+        "Keep the stamped receipt for Local government grant with the Medicare card until Department of Infrastructure, Transport, Regional Development and Local Government marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Infrastructure project query",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Infrastructure project query",
+              "body": "Catherine King's title covers infrastructure, transport, regional development, and local government. It is the Commonwealth roads, rail, and local-government desk. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the Medicare card to the form",
+              "body": "The name and number on the Medicare card must match the Infrastructure project query form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Infrastructure project query receipt before you leave Canberra. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "department-of-industry-science-and-resources",
+      "name": "Department of Industry, Science and Resources",
+      "description": "Industry, science, and resources cover grants, critical minerals, and science funding. Tim Ayres holds industry and science in cabinet.",
+      "icon": "Factory",
+      "accent": "#44403C",
+      "services": [
+        {
+          "name": "Industry grant file",
+          "description": "Industry grant file is filed with Department of Industry, Science and Resources. Industry, science, and resources cover grants, critical minerals, and science funding. Tim Ayres holds industry and science in cabinet."
+        },
+        {
+          "name": "Resources tenure query",
+          "description": "Resources tenure query is filed with Department of Industry, Science and Resources. Industry, science, and resources cover grants, critical minerals, and science funding. Tim Ayres holds industry and science in cabinet."
+        },
+        {
+          "name": "Science programme application",
+          "description": "Science programme application is filed with Department of Industry, Science and Resources. Industry, science, and resources cover grants, critical minerals, and science funding. Tim Ayres holds industry and science in cabinet."
+        }
+      ],
+      "commonIssues": [
+        "The Medicare card spelling does not match the Industry grant file file, so Department of Industry, Science and Resources sends the applicant back.",
+        "Resources tenure query slots in Canberra fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Science programme application was issued without the stamp Department of Industry, Science and Resources requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original Medicare card. Department of Industry, Science and Resources will not open a Industry grant file file from a phone photo alone.",
+        "Keep the stamped receipt for Resources tenure query with the Medicare card until Department of Industry, Science and Resources marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Industry grant file",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Industry grant file",
+              "body": "Industry, science, and resources cover grants, critical minerals, and science funding. Tim Ayres holds industry and science in cabinet. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the Medicare card to the form",
+              "body": "The name and number on the Medicare card must match the Industry grant file form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Industry grant file receipt before you leave Canberra. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "attorney-general-s-department",
+      "name": "Attorney-General's Department",
+      "description": "Michelle Rowland is Attorney-General. Federal legal assistance and the federal courts' administrative side are this department.",
+      "icon": "Scale",
+      "accent": "#334155",
+      "services": [
+        {
+          "name": "Federal legal aid referral",
+          "description": "Federal legal aid referral is filed with Attorney-General's Department. Michelle Rowland is Attorney-General. Federal legal assistance and the federal courts' administrative side are this department."
+        },
+        {
+          "name": "Document legalisation",
+          "description": "Document legalisation is filed with Attorney-General's Department. Michelle Rowland is Attorney-General. Federal legal assistance and the federal courts' administrative side are this department."
+        },
+        {
+          "name": "Privacy complaint pointer",
+          "description": "Privacy complaint pointer is filed with Attorney-General's Department. Michelle Rowland is Attorney-General. Federal legal assistance and the federal courts' administrative side are this department."
+        }
+      ],
+      "commonIssues": [
+        "The Medicare card spelling does not match the Federal legal aid referral file, so Attorney-General's Department sends the applicant back.",
+        "Document legalisation slots in Canberra fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Privacy complaint pointer was issued without the stamp Attorney-General's Department requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original Medicare card. Attorney-General's Department will not open a Federal legal aid referral file from a phone photo alone.",
+        "Keep the stamped receipt for Document legalisation with the Medicare card until Attorney-General's Department marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Federal legal aid referral",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Federal legal aid referral",
+              "body": "Michelle Rowland is Attorney-General. Federal legal assistance and the federal courts' administrative side are this department. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the Medicare card to the form",
+              "body": "The name and number on the Medicare card must match the Federal legal aid referral form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Federal legal aid referral receipt before you leave Canberra. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "department-of-defence",
+      "name": "Department of Defence",
+      "description": "Defence, with veterans' affairs under Matt Keogh in the outer ministry, handles service papers and the Department of Veterans' Affairs claims path.",
+      "icon": "Shield",
+      "accent": "#44403C",
+      "services": [
+        {
+          "name": "Defence service record",
+          "description": "Defence service record is filed with Department of Defence. Defence, with veterans' affairs under Matt Keogh in the outer ministry, handles service papers and the Department of Veterans' Affairs claims path."
+        },
+        {
+          "name": "Veterans' Affairs claim",
+          "description": "Veterans' Affairs claim is filed with Department of Defence. Defence, with veterans' affairs under Matt Keogh in the outer ministry, handles service papers and the Department of Veterans' Affairs claims path."
+        },
+        {
+          "name": "Base access query",
+          "description": "Base access query is filed with Department of Defence. Defence, with veterans' affairs under Matt Keogh in the outer ministry, handles service papers and the Department of Veterans' Affairs claims path."
+        }
+      ],
+      "commonIssues": [
+        "The Medicare card spelling does not match the Defence service record file, so Department of Defence sends the applicant back.",
+        "Veterans' Affairs claim slots in Canberra fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Base access query was issued without the stamp Department of Defence requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original Medicare card. Department of Defence will not open a Defence service record file from a phone photo alone.",
+        "Keep the stamped receipt for Veterans' Affairs claim with the Medicare card until Department of Defence marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Defence service record",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Defence service record",
+              "body": "Defence, with veterans' affairs under Matt Keogh in the outer ministry, handles service papers and the Department of Veterans' Affairs claims path. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the Medicare card to the form",
+              "body": "The name and number on the Medicare card must match the Defence service record form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Defence service record receipt before you leave Canberra. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "department-of-the-prime-minister-and-cabinet",
+      "name": "Department of the Prime Minister and Cabinet",
+      "description": "The Department of the Prime Minister and Cabinet supports Anthony Albanese and houses coordinating tasks, including the Indigenous Australians portfolio.",
+      "icon": "Landmark",
+      "accent": "#0F172A",
+      "services": [
+        {
+          "name": "PM&C correspondence",
+          "description": "PM&C correspondence is filed with Department of the Prime Minister and Cabinet. The Department of the Prime Minister and Cabinet supports Anthony Albanese and houses coordinating tasks, including the Indigenous Australians portfolio."
+        },
+        {
+          "name": "Indigenous Australians programme query",
+          "description": "Indigenous Australians programme query is filed with Department of the Prime Minister and Cabinet. The Department of the Prime Minister and Cabinet supports Anthony Albanese and houses coordinating tasks, including the Indigenous Australians portfolio."
+        },
+        {
+          "name": "Cabinet coordination note",
+          "description": "Cabinet coordination note is filed with Department of the Prime Minister and Cabinet. The Department of the Prime Minister and Cabinet supports Anthony Albanese and houses coordinating tasks, including the Indigenous Australians portfolio."
+        }
+      ],
+      "commonIssues": [
+        "The Medicare card spelling does not match the PM&C correspondence file, so Department of the Prime Minister and Cabinet sends the applicant back.",
+        "Indigenous Australians programme query slots in Canberra fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Cabinet coordination note was issued without the stamp Department of the Prime Minister and Cabinet requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original Medicare card. Department of the Prime Minister and Cabinet will not open a PM&C correspondence file from a phone photo alone.",
+        "Keep the stamped receipt for Indigenous Australians programme query with the Medicare card until Department of the Prime Minister and Cabinet marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File PM&C correspondence",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for PM&C correspondence",
+              "body": "The Department of the Prime Minister and Cabinet supports Anthony Albanese and houses coordinating tasks, including the Indigenous Australians portfolio. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the Medicare card to the form",
+              "body": "The name and number on the Medicare card must match the PM&C correspondence form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the PM&C correspondence receipt before you leave Canberra. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
